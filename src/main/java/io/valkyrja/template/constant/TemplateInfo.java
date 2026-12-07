@@ -15,7 +15,7 @@ public final class TemplateInfo {
     public static final String VERSION = "26.0.51";
 
     /** The package version build datetime. */
-    public static final String VERSION_BUILD_DATE_TIME = "December 6 2026 14:36:15 MST";
+    public static final String VERSION_BUILD_DATE_TIME = "December 7 2026 15:36:23 MST";
 
     private TemplateInfo() {}
 }
