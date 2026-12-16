@@ -12,10 +12,10 @@ package io.valkyrja.template.constant;
 public final class TemplateInfo {
 
     /** The package version. */
-    public static final String VERSION = "26.0.54";
+    public static final String VERSION = "26.0.55";
 
     /** The package version build datetime. */
-    public static final String VERSION_BUILD_DATE_TIME = "December 12 2026 22:28:35 MST";
+    public static final String VERSION_BUILD_DATE_TIME = "December 15 2026 23:52:50 MST";
 
     private TemplateInfo() {}
 }
