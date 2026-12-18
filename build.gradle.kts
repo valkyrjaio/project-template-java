@@ -42,7 +42,7 @@ repositories {
 }
 
 dependencies {
-    implementation("io.valkyrja:valkyrja:26.13.9")
+    implementation("io.valkyrja:valkyrja:26.14.0")
 }
 
 tasks.withType<JavaCompile> {
