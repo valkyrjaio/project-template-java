@@ -1,6 +1,11 @@
 # Release Notes for 26.x
 
-## [Unreleased](https://github.com/valkyrjaio/project-template-java/compare/v26.0.57...26.x)
+## [Unreleased](https://github.com/valkyrjaio/project-template-java/compare/v26.0.58...26.x)
+
+## [v26.0.58](https://github.com/valkyrjaio/project-template-java/compare/v26.0.57...v26.0.58) - 2026-12-31
+
+* [Workflow] ci: Update .github workflow refs to v26.31.0 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/project-template-java/pull/212
+* [Dependency] build: Update Gradle dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/project-template-java/pull/214
 
 ## [v26.0.57](https://github.com/valkyrjaio/project-template-java/compare/v26.0.56...v26.0.57) - 2026-12-22
 
